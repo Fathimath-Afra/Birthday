@@ -1,6 +1,6 @@
 // All editable dates, copy, captions, photo paths and soundtrack settings live here.
 export const birthday = new Date('2026-12-16T00:00:00+05:30');
-export const loadingLines = ["Loading Hussu's birthday…", 'Calming down shylaa…', 'Adding extra love…', 'Preparing the cake situation…'];
+export const loadingLines = ["Loading Hussu's birthday…", 'Calming down shylaa…', 'Adding extra love…', 'Preparing birthday surprises…'];
 export const yesNoPage = {
   question: 'Before the birthday chaos begins… do you love your Shylaa?',
   yes: 'Correct answer. Your prize is one very clingy birthday kiss 💋',
@@ -9,7 +9,7 @@ export const yesNoPage = {
 export const gifts = [
   { icon: '💌', title: 'A little love note', detail: 'A whole page of things I have been wanting to tell you.', target: 'letter', action: 'Read your letter' },
   { icon: '📸', title: 'The camera-roll time machine', detail: 'First messages, first photos, and all our favourite us-moments.', target: 'flowers', action: 'See our moments' },
-  { icon: '🌟', title: 'One birthday wish', detail: 'Close your eyes and make one wish. I am cheering for it already.', target: 'cake', action: 'Make your wish' }
+  { icon: '🌟', title: 'One birthday wish', detail: 'Close your eyes and make one wish. I am cheering for it already.', target: 'journal', action: 'Read your birthday message' }
 ];
 export const journalNotes = [
   'Our first message: tiny beginning, enormous plot.',
@@ -45,12 +45,6 @@ export const photos = [
   { src: '/photos/our%20photo27.jpeg', caption: 'The album continues, obviously #27' },
   { src: '/photos/engagment%20surprise%20entry.jpeg', caption: 'The surprise entry: you took the risk and showed up for me 🥹' },
   { src: '/photos/our%20engagement%20-%2027%20august%202026.jpeg', caption: 'Our engagement · 27 August 2026 💍' }
-];
-export const memories = [
-  ['The 1-hour call', 'I knew right then. You were my type from that very first call.'],
-  ['Konishtt samsaram', 'Annoying me, loved by me 😂'], ['Oman Chips', 'Never forgotten. Never shared? To be discussed.'],
-  ['The car outside my house', 'The bravest, sweetest thing ever.'], ['Good morning texts', 'My favourite way to wake up.'],
-  ['The Ex Topic 🚫', 'Enter at your own risk. Handle with snacks and extreme caution.']
 ];
 export const letter = `Happy Birthday, my hussuuuuu! ❤️
 
